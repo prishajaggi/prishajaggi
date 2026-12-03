@@ -22,28 +22,26 @@ I'm currently strengthening my programming foundations while exploring Artificia
 
 ## 🛠️ Tech Stack
 
-**Languages**
-- Python
-- HTML
-- CSS
-
-**Tools**
-- Git & GitHub
-- VS Code
-- Linux
-
-**Currently Exploring**
-- JavaScript
-- Bash Scripting
-- AI/ML Fundamentals
+| Category | Skills |
+|---|---|
+| Programming Languages | Python, JavaScript |
+| Web Development | HTML, CSS |
+| Tools | Git, GitHub, VS Code |
+| Operating Systems | Linux, Ubuntu (WSL) |
+| Scripting | Bash |
+| Concepts | REST APIs, JSON, Git Workflows |
 
 ---
+
 
 ## 🚧 Projects
 
 A growing collection of projects built while learning and experimenting.
 
-More coming soon!
+- **[DeveloperPortfolio](https://github.com/prishajaggi/DeveloperPortfolio)** – Practical work in Linux, Bash scripting, GitHub, REST APIs, and web development.
+- **[JavaScript Quiz Game](https://github.com/prishajaggi/Quiz-JavaScript-)** – An interactive quiz application built using HTML, CSS, and JavaScript.
+- **[Zudio Website – Frontend Demo](https://github.com/prishajaggi/E-CommercePortal-Demo-Zudio-)** – A fashion retail frontend demonstration built using HTML and CSS.
+
 
 ---
 
@@ -58,9 +56,10 @@ More coming soon!
 
 ## 🤝 Let's Connect
 
-- 💼 LinkedIn: www.linkedin.com/in/prishajaggi
-- 📧 Email: prishajaggi23479@gmail.com
+- 💼 LinkedIn: [www.linkedin.com/in/prishajaggi](https://www.linkedin.com/in/prishajaggi/)
+- 📧 Email: [prishajaggi23479@gmail.com](mailto:prishajaggi23479@gmail.com)
 
 ---
 
 ✨ *Learning, experimenting, and building — one project at a time.*
+
